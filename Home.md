@@ -56,6 +56,12 @@ The R&D teams have requested more possibilities to access and/or modifiy informa
 * Download and upload component source code.
 * Download of clearing reports.
 
+###1.7 Sync project BOM via Maven Build
+
+1. Maven plugin reads, project name, list of dependencies of project
+2. Maven plugin requests list of releases for project with name from sw360
+3. If no project available on sw360 create a new one (for requested user)
+4. Maven plugin updates list of releases of project according to list of dependencies. A dependency corresponds to a release if vender = groupId, name = name and version = version
 
 ##2. Technical Notes
 
